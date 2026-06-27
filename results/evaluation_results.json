@@ -1,0 +1,150 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "seed": 42,
+  "hyperparameters": {
+    "epochs": 6,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "max_length": 192
+  },
+  "label2id": {
+    "opinion_argument": 0,
+    "personal_experience": 1,
+    "question_request": 2,
+    "technical_explanation": 3
+  },
+  "split_sizes": {
+    "train": 140,
+    "validation": 30,
+    "test": 30
+  },
+  "train_label_distribution": {
+    "opinion_argument": 35,
+    "technical_explanation": 35,
+    "question_request": 35,
+    "personal_experience": 35
+  },
+  "validation_label_distribution": {
+    "technical_explanation": 8,
+    "personal_experience": 8,
+    "opinion_argument": 7,
+    "question_request": 7
+  },
+  "test_label_distribution": {
+    "opinion_argument": 8,
+    "question_request": 8,
+    "technical_explanation": 7,
+    "personal_experience": 7
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3932925992541842,
+      "validation_loss": 1.3669818043708801,
+      "validation_accuracy": 0.36666666666666664
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3473281330532498,
+      "validation_loss": 1.3360528349876404,
+      "validation_accuracy": 0.5333333333333333
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2735700607299805,
+      "validation_loss": 1.2526557445526123,
+      "validation_accuracy": 0.6666666666666666
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.1176001760694716,
+      "validation_loss": 1.100427508354187,
+      "validation_accuracy": 0.7666666666666667
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8931266069412231,
+      "validation_loss": 0.935829758644104,
+      "validation_accuracy": 0.7666666666666667
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6757122476895651,
+      "validation_loss": 0.8075584173202515,
+      "validation_accuracy": 0.7333333333333333
+    }
+  ],
+  "fine_tuned": {
+    "test_loss": 0.7895980477333069,
+    "accuracy": 0.7666666666666667,
+    "classification_report": {
+      "opinion_argument": {
+        "precision": 0.5714285714285714,
+        "recall": 0.5,
+        "f1-score": 0.5333333333333333,
+        "support": 8.0
+      },
+      "personal_experience": {
+        "precision": 0.8333333333333334,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7692307692307693,
+        "support": 7.0
+      },
+      "question_request": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+      },
+      "technical_explanation": {
+        "precision": 0.75,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8,
+        "support": 7.0
+      },
+      "accuracy": 0.7666666666666667,
+      "macro avg": {
+        "precision": 0.7609126984126984,
+        "recall": 0.7678571428571429,
+        "f1-score": 0.7609351432880844,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.7588624338624339,
+        "recall": 0.7666666666666667,
+        "f1-score": 0.7593564605329313,
+        "support": 30.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        4,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "baseline": {
+    "status": "not_run",
+    "reason": "GROQ_API_KEY was not available in the local environment."
+  }
+}

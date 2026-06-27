@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# DistilBERT weights exceed GitHub's normal file-size limit.
+# Regenerate with: python3 scripts/train_distilbert.py
+model/
+
+# Intermediate demo build artifacts. Keep demo/takemeter_demo.mp4.
+demo/takemeter_demo_no_audio.mp4
+demo/takemeter_demo.aiff
